@@ -1,0 +1,12 @@
+.DS_Store
+.cursor/
+venv/
+__pycache__/
+frontend/node_modules/
+data/
+# Large backend JSON files
+backend/*.json
+backend/**/data*.json
+backend/**/yelp_*.json
+backend/travel.db
+backend/models/*.json
